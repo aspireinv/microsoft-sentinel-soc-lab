@@ -16,14 +16,14 @@ I installed and successfully connected the Microsoft Threat Intelligence data co
 
 The connector enables the integration of Indicators of Compromise (IOCs) from Microsoft Defender Threat Intelligence (MDTI).
 
-![Microsoft Threat Intelligence connector configuration](images/Conectando_MDTI%281%29.webp)
+![Microsoft Threat Intelligence connector configuration](./images/mdti-connector.webp)
 
 The connector is associated with the following tables:
 
 - `ThreatIntelIndicators`
 - `ThreatIntelObjects`
 
-![Successful MDTI connection](images/conectando-MDTINEW.webp)
+![Successful MDTI connection](./images/mdti-connection-success.webp)
 
 The connection was successfully established. Threat Intelligence data ingestion had not yet been verified at the time of this documentation.
 
@@ -61,7 +61,7 @@ The analysis involved:
 | P99 | 25 |
 | Maximum | 25 |
 
-![Network reconnaissance statistical analysis](images/ejercicio6.1%281%29.webp)
+![Network reconnaissance statistical analysis](./images/port-scan-baseline.webp)
 
 The results showed that most source-destination pairs contacted only one or two distinct ports, while the upper end of the distribution reached 25 ports.
 
@@ -87,7 +87,7 @@ The following event types were analyzed:
 | `user.mfa.factor.reset_all` | Reset of all MFA factors |
 | `user.mfa.factor.update` | Enrollment of a new TOTP authentication factor |
 
-![Okta MFA event investigation](images/oktaV2mfa%281%29.webp)
+![Okta MFA event investigation](./images/okta-mfa-events.webp)
 
 The query returned three successful MFA-related events.
 
@@ -119,7 +119,7 @@ The detection logic uses KQL to:
 | Correlation Window | 30 minutes |
 | Matching Events | 3 |
 
-![MFA event correlation and detection rule](images/mfarule%281%29.webp)
+![MFA event correlation and detection rule](./images/mfa-correlation-rule.webp)
 
 The query returned three matching MFA events associated with the same account and source IP address.
 
