@@ -16,7 +16,7 @@ I installed and successfully connected the Microsoft Threat Intelligence data co
 
 The connector enables the integration of Indicators of Compromise (IOCs) from Microsoft Defender Threat Intelligence (MDTI).
 
-![Microsoft Threat Intelligence connector configuration](./images/mdti-connector.webp)
+![Microsoft Threat Intelligence connector configuration](../image/mdti-connector.webp)
 
 The connector is associated with the following tables:
 
