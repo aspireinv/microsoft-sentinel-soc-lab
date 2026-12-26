@@ -162,28 +162,6 @@ The detection rule was provided by the official Microsoft Sentinel training lab 
 
 ---
 
-## Current Project Status
-
-**Status: In Progress**
-
-- [x] Initial environment deployment
-- [x] Security telemetry ingestion
-- [x] Microsoft Threat Intelligence connector integration
-- [x] Network reconnaissance analysis
-- [x] Statistical baseline analysis
-- [x] Okta MFA event investigation
-- [x] MFA detection rule analysis and event correlation
-- [ ] Threat Intelligence data ingestion validation
-- [ ] Completion of the remaining training exercises
-
-The official Microsoft Sentinel training exercises are ongoing.
-
-The current objective is to become familiar with the platform, understand how security detections work, and develop the technical foundations required for independent SOC investigations and detection engineering.
-
-This document will be updated as additional training exercises are completed.
-
----
-
 ## References
 
 - [Microsoft Sentinel Training Lab](https://github.com/Azure/Azure-Sentinel/tree/master/Tools/Microsoft-Sentinel-Training-Lab)
