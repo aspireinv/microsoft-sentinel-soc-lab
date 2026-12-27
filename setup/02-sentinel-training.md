@@ -176,13 +176,13 @@ A custom Watchlist named `BusinessCriticalAWS` was configured to classify AWS se
 
 The `EventSource` field was selected as the SearchKey to enable correlation with AWS CloudTrail telemetry.
 
-![Watchlist configuration](images/creating-watchlist.webp)
+![Watchlist configuration](../images/creating-watchlist.webp)
 
 ### Watchlist Deployment
 
 Due to an error in the Microsoft Defender creation wizard, the Watchlist resource was successfully deployed using Azure Cloud Shell, PowerShell and the Azure Resource Manager REST API.
 
-![Watchlist deployment](images/creating-watchlist-success.webp)
+![Watchlist deployment](../images/creating-watchlist-success.webp)
 
 ### Detection Enrichment
 
@@ -217,7 +217,7 @@ Monitor SIEM data ingestion, identify high-volume data sources and evaluate cost
 
 The `Usage` table was queried through KQL to analyze billable data ingestion over the last 30 days.
 
-![Data ingestion analysis](images/checking-usage.webp)
+![Data ingestion analysis](../images/checking-usage.webp)
 
 The analysis identified `ThreatIntelIndicators` as the primary source of billable telemetry within the workspace.
 
@@ -225,13 +225,13 @@ The analysis identified `ThreatIntelIndicators` as the primary source of billabl
 
 The Workspace Usage Report workbook was installed through the Microsoft Sentinel Content Hub to visualize workspace consumption and ingestion trends.
 
-![Workspace Usage Report installation](images/installing-workbook.webp)
+![Workspace Usage Report installation](../images/installing-workbook.webp)
 
 ### Workspace Monitoring
 
 Weekly and monthly ingestion patterns were analyzed using the deployed workbook, revealing variations in data consumption and a significant ingestion increase on December 27.
 
-![Workspace usage monitoring](images/checking-usabe-by-workbook.webp)
+![Workspace usage monitoring](../images/checking-usabe-by-workbook.webp)
 
 One workbook visualization required additional resource configuration.
 
