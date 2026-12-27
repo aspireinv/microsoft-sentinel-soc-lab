@@ -162,6 +162,89 @@ The detection rule was provided by the official Microsoft Sentinel training lab 
 
 ---
 
+## 6. Watchlist Integration
+
+**Microsoft Sentinel Training Lab — Exercise 8**
+
+### Objective
+
+Enrich security detections with business context using Microsoft Sentinel Watchlists.
+
+### Watchlist Configuration
+
+A custom Watchlist named `BusinessCriticalAWS` was configured to classify AWS services according to their business criticality.
+
+The `EventSource` field was selected as the SearchKey to enable correlation with AWS CloudTrail telemetry.
+
+![Watchlist configuration](images/creating-watchlist.webp)
+
+### Watchlist Deployment
+
+Due to an error in the Microsoft Defender creation wizard, the Watchlist resource was successfully deployed using Azure Cloud Shell, PowerShell and the Azure Resource Manager REST API.
+
+![Watchlist deployment](images/creating-watchlist-success.webp)
+
+### Detection Enrichment
+
+The Watchlist can be accessed through KQL using:
+
+```kql
+_GetWatchlist('BusinessCriticalAWS')
+```
+
+The objective is to enrich AWS security detections with business criticality information and improve alert prioritization.
+
+Resource deployment was successful. Item ingestion and detection rule enrichment remain pending final verification.
+
+### Security Relevance
+
+- Contextual enrichment of security events.
+- Risk-based alert prioritization.
+- Business-critical asset identification.
+- Cloud security monitoring.
+
+---
+
+## 7. Cost Management & Ingestion Analysis
+
+**Microsoft Sentinel Training Lab — Exercise 9**
+
+### Objective
+
+Monitor SIEM data ingestion, identify high-volume data sources and evaluate cost optimization opportunities.
+
+### Data Ingestion Analysis
+
+The `Usage` table was queried through KQL to analyze billable data ingestion over the last 30 days.
+
+![Data ingestion analysis](images/checking-usage.webp)
+
+The analysis identified `ThreatIntelIndicators` as the primary source of billable telemetry within the workspace.
+
+### Workspace Usage Report
+
+The Workspace Usage Report workbook was installed through the Microsoft Sentinel Content Hub to visualize workspace consumption and ingestion trends.
+
+![Workspace Usage Report installation](images/installing-workbook.webp)
+
+### Workspace Monitoring
+
+Weekly and monthly ingestion patterns were analyzed using the deployed workbook, revealing variations in data consumption and a significant ingestion increase on December 27.
+
+![Workspace usage monitoring](images/checking-usabe-by-workbook.webp)
+
+One workbook visualization required additional resource configuration.
+
+### Security Relevance
+
+- SIEM ingestion and consumption monitoring.
+- Identification of high-volume data sources.
+- Detection of abnormal ingestion patterns.
+- Operational cost optimization.
+- Balancing security visibility and resource consumption.
+
+---
+
 ## References
 
 - [Microsoft Sentinel Training Lab](https://github.com/Azure/Azure-Sentinel/tree/master/Tools/Microsoft-Sentinel-Training-Lab)
