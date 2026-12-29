@@ -164,7 +164,6 @@ The detection rule was provided by the official Microsoft Sentinel training lab 
 
 ## 6. Watchlist Integration
 
-**Microsoft Sentinel Training Lab — Exercise 8**
 
 ### Objective
 
@@ -207,7 +206,6 @@ Resource deployment was successful. Item ingestion and detection rule enrichment
 
 ## 7. Cost Management & Ingestion Analysis
 
-**Microsoft Sentinel Training Lab — Exercise 9**
 
 ### Objective
 
@@ -245,10 +243,120 @@ One workbook visualization required additional resource configuration.
 
 ---
 
+## 8. Table Management, Tiers & Retention
+
+Microsoft Sentinel table management was explored to understand how security telemetry is stored, retained and processed across different storage tiers.
+
+The main areas covered included:
+
+- Analytics and Data Lake tiers.
+- Data retention policies.
+- Storage and ingestion costs.
+- Real-time detection requirements.
+- Historical security investigations.
+
+This provided practical knowledge of how SOC teams can balance detection coverage, data availability and operational costs.
+
+---
+
+## 9. Platform Updates and Adaptation
+
+Following the Microsoft Sentinel and Defender platform updates introduced in September 2026, several procedures described in the original training material changed for newly onboarded environments.
+
+Microsoft introduced an integrated Sentinel SIEM and Data Lake onboarding experience, eliminating the need for separate Data Lake onboarding in new deployments.
+
+Additional changes included:
+
+- Integrated Data Lake management through Table Management.
+- Interactive KQL queries through Advanced Hunting.
+- Advanced data processing and custom security analytics through Microsoft Fabric.
+- Updated Microsoft Sentinel MCP capabilities and tool collections.
+
+Consequently, several legacy Data Lake workflows, advanced analytics and external tool integrations were excluded from the practical implementation of this project.
+
+The lab was adapted to the updated platform architecture, focusing on the security monitoring and administration capabilities available within the deployed environment.
+
+[Microsoft Sentinel Platform Updates — September 2026](https://learn.microsoft.com/en-us/azure/sentinel/whats-new#september-2026)
+
+---
+
+## 10. Data Transformation & Split Ingestion
+
+### Objective
+
+Optimize security telemetry ingestion by selectively routing events between the Analytics and Data Lake tiers according to their detection value.
+
+### Split Rule Configuration
+
+A split ingestion rule was configured for the `CommonSecurityLog` table using the following KQL condition:
+
+```kql
+Activity in ("drop", "deny", "reset-both")
+```
+
+![CommonSecurityLog split ingestion rule](../images/creating-split-rule.png)
+
+The rule was designed to retain denied, dropped and reset connections in the Analytics tier while routing the remaining events to the Data Lake tier.
+
+This approach prioritizes firewall events relevant to network reconnaissance detection while preserving historical telemetry for further investigations.
+
+### Security Relevance
+
+- Selective security telemetry ingestion.
+- SIEM cost optimization.
+- Data lifecycle management.
+- Prioritization of detection-relevant events.
+- Historical data preservation.
+
+Split ingestion requires careful consideration of existing detection rules, as excluding specific events from the Analytics tier may introduce gaps in real-time detection coverage.
+
+---
+
+## 11. Project Completion
+
+**Project Status: Completed**
+
+This project concludes the guided Microsoft Sentinel training phase of my cybersecurity portfolio.
+
+Throughout the lab, I gained practical experience deploying, configuring and operating a cloud-based SIEM environment using simulated enterprise security telemetry.
+
+### Technical Skills Developed
+
+- Microsoft Sentinel administration.
+- Microsoft Defender XDR and Advanced Hunting.
+- Kusto Query Language (KQL).
+- Security telemetry ingestion and validation.
+- Data Collection Rules (DCRs) and Data Collection Endpoints (DCEs).
+- Threat Intelligence integration.
+- Network reconnaissance detection.
+- Statistical analysis and detection threshold tuning.
+- Identity security and MFA event investigation.
+- Event correlation and detection logic analysis.
+- Watchlist integration.
+- Azure REST API, PowerShell and Azure CLI.
+- Security monitoring through Azure Workbooks.
+- SIEM cost management and ingestion optimization.
+- Data retention and tier management.
+- Data transformation and split ingestion.
+- Cloud infrastructure troubleshooting.
+
+### Conclusion
+
+The Microsoft Sentinel Training Lab provided a practical foundation for understanding how security operations teams collect, process, investigate and prioritize security events within a centralized monitoring environment.
+
+The project also involved resolving deployment issues, troubleshooting API requests, handling telemetry ingestion failures and adapting existing training procedures to platform updates.
+
+These challenges strengthened my technical troubleshooting, independent research and cloud security administration skills.
+
+The next phase of my portfolio will focus on independent security investigations, custom detection engineering, threat hunting and incident response using external forensic and security datasets.
+
+---
+
 ## References
 
 - [Microsoft Sentinel Training Lab](https://github.com/Azure/Azure-Sentinel/tree/master/Tools/Microsoft-Sentinel-Training-Lab)
 - [Microsoft Sentinel Documentation](https://learn.microsoft.com/en-us/azure/sentinel/)
 - [Microsoft Defender XDR Documentation](https://learn.microsoft.com/en-us/defender-xdr/)
 - [Kusto Query Language Documentation](https://learn.microsoft.com/en-us/kusto/query/)
+- [Microsoft Sentinel Platform Updates](https://learn.microsoft.com/en-us/azure/sentinel/whats-new)
 - [MITRE ATT&CK Framework](https://attack.mitre.org/)
