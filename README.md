@@ -318,16 +318,6 @@ The knowledge acquired throughout this laboratory will serve as the foundation f
 
 ---
 
-## Disclaimer
-
-This is a personal educational cybersecurity project based on Microsoft's official training environment.
-
-All activities were conducted within an authorized laboratory environment using simulated security telemetry.
-
-The documented findings represent training scenarios and should not be interpreted as evidence of actual security incidents within a production environment.
-
----
-
 ## References
 
 - [Official Microsoft Sentinel Training Lab](https://github.com/Azure/Azure-Sentinel/tree/master/Tools/Microsoft-Sentinel-Training-Lab)
